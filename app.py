@@ -114,4 +114,4 @@ st.bar_chart(bieu_do)
 # Thông tin người tạo
 st.markdown("---")
 st.caption("Người thực hiện: Võ Thị Minh Thanh")
-st.caption("MSSV: Vui lòng điền mã số sinh viên của bạn.")
+st.caption("MSSV: 082308004164.")
